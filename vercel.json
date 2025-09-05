@@ -3,7 +3,7 @@
     {
       "source": "/((?!maintenance.html).*)",
       "destination": "/maintenance.html",
-      "statusCode": 503
+      "permanent": false
     }
   ]
 }
